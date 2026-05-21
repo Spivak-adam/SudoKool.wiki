@@ -1,4 +1,4 @@
-Welcome to the SudoKool wiki!
+**Welcome to the SudoKool wiki!**
 
 This wiki documents the development progress of the SudoKool project, including research, planning, implementation notes, architecture decisions, and technical references used throughout development.
 
