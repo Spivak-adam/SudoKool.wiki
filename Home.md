@@ -1,1 +1,7 @@
 Welcome to the SudoKool wiki!
+
+This wiki documents the development progress of the SudoKool project, including research, planning, implementation notes, architecture decisions, and technical references used throughout development.
+
+Any information, articles, documentation, tutorials, or resources researched and applied to the project will be included here as citations and references to support the design and development process.
+
+The goal of this wiki is to provide clear documentation of the project’s evolution, showcase development progress, and maintain transparency for the technologies, concepts, and methodologies used while building SudoKool.
