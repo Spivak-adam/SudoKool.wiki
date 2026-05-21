@@ -1,3 +1,4 @@
+_Owner: Adam Spivak | Created on: 5-21-2026_
 **Welcome to the SudoKool wiki!**
 
 This wiki documents the development progress of the SudoKool project, including research, planning, implementation notes, architecture decisions, and technical references used throughout development.
