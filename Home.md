@@ -25,7 +25,7 @@ The goal of this wiki is to provide clear documentation of the project’s evolu
 + Sprint workflow
 
 **Research & Citation**
-+ [Documentation used](Documentation used)
++ [Documentation used](Documentation-used)
 + Articles/references
 
 **Challenges & Solutions**
