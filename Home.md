@@ -7,27 +7,27 @@ Any information, articles, documentation, tutorials, or resources researched and
 
 The goal of this wiki is to provide clear documentation of the project’s evolution, showcase development progress, and maintain transparency for the technologies, concepts, and methodologies used while building SudoKool.
 
-**Overview** 
+## **Overview** 
 + [TEST Hyperlink](https://google.com)
 
-**Tech Stack**
+### **Tech Stack**
 +Frontend
 + Backend
 + Database
 + APIs/tools used
 
-**Architecture**
-+ System design diagram
+### **Architecture**
++ [System design diagram](System-Design-Diagram)
 + Request flow
 
-**Development Process**
+### **Development Process**
 + Jira board
 + Sprint workflow
 
-**Research & Citation**
+### **Research & Citation**
 + [Documentation used](Documentation-used)
 + Articles/references
 
-**Challenges & Solutions**
+### **Challenges & Solutions**
 + Problems encountered
 + How you solved them
