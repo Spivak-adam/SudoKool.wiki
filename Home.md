@@ -11,11 +11,23 @@ The goal of this wiki is to provide clear documentation of the project’s evolu
 + [TEST Hyperlink](https://google.com)
 
 **Tech Stack**
+Frontend
+Backend
+Database
+APIs/tools used
 
 **Architecture**
+System design diagram
+Request flow
 
 **Development Process**
+Jira board
+Sprint workflow
 
 **Research & Citation**
+Documentation used
+Articles/references
 
 **Challenges & Solutions**
+Problems encountered
+How you solved them
