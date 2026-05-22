@@ -5,6 +5,7 @@
 + [File Configuration](https://angular.dev/reference/configs/file-structure)
 + [First Home page](https://angular.dev/tutorials/first-app/02-Home)
 + [Angular Grids](https://angular.dev/guide/aria/grid)
++ [Angular Grids 2](https://angular.dev/api/aria/grid/Grid)
 
 ### C#
 
