@@ -9,5 +9,6 @@
 ### C#
 + [Get Started with C#](https://code.visualstudio.com/docs/csharp/get-started)
 + [C# Extension for VS](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
++ [Install .NET](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-10.0.300-windows-x64-installer)
 
 ### SQL Server
