@@ -11,5 +11,6 @@
 + [C# Extension for VS](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
 + [Install .NET](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-10.0.300-windows-x64-installer)
 + [Walk through of setting up #C](https://saeidkhoorani.medium.com/brief-practical-guide-to-building-a-professional-backend-with-c-net-523d94bfd59b)
++ [Building the .Net C# API](https://learn.microsoft.com/en-in/training/modules/build-web-api-aspnet-core/3-exercise-create-web-api)
 
 ### SQL Server
