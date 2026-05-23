@@ -7,5 +7,7 @@
 + [Table Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/td)
 
 ### C#
++ [Get Started with C#](https://code.visualstudio.com/docs/csharp/get-started)
++ [C# Extension for VS](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
 
 ### SQL Server
