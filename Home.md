@@ -11,7 +11,7 @@ The goal of this wiki is to provide clear documentation of the project’s evolu
 + [TEST Hyperlink](https://google.com)
 
 ### **Tech Stack**
-+Frontend
++ Frontend
 + Backend
 + Database
 + APIs/tools used
