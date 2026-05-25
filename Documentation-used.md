@@ -12,9 +12,9 @@
 + [Install .NET](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-10.0.300-windows-x64-installer)
 + [Walk through of setting up #C](https://saeidkhoorani.medium.com/brief-practical-guide-to-building-a-professional-backend-with-c-net-523d94bfd59b)
 + [Building the .Net C# API](https://learn.microsoft.com/en-in/training/modules/build-web-api-aspnet-core/3-exercise-create-web-api)
-[Microsoft.EntityFrameworkCore.SqlServer](Microsoft.EntityFrameworkCore.SqlServer)
 
 ### SQL Server
 + [Download SQL Server Express](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
 + [SQL Server Management Studio](https://learn.microsoft.com/en-us/ssms/install/install?redirectedfrom=MSDN)
 + [Connect C# server to local Database](https://learn.microsoft.com/en-in/training/modules/build-web-api-minimal-database/)
++ [Microsoft.EntityFrameworkCore.SqlServer](Microsoft.EntityFrameworkCore.SqlServer)
