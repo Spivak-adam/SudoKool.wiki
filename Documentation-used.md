@@ -16,3 +16,4 @@
 ### SQL Server
 + [Download SQL Server Express](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
 + [SQL Server Management Studio](https://learn.microsoft.com/en-us/ssms/install/install?redirectedfrom=MSDN)
++ [Connect C# server to local Database](https://learn.microsoft.com/en-in/training/modules/build-web-api-minimal-database/)
