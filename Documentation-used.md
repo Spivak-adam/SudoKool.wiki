@@ -4,6 +4,7 @@
 + [File Configuration](https://angular.dev/reference/configs/file-structure)
 + [First Home page](https://angular.dev/tutorials/first-app/02-Home)
 + [Table Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/td)
++ [@For in angular](https://angular.dev/api/core/@for#track-and-objects-identity)
 
 ### C#
 + [Get Started with C#](https://code.visualstudio.com/docs/csharp/get-started)
