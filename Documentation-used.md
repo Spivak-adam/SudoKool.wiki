@@ -18,3 +18,5 @@
 + [SQL Server Management Studio](https://learn.microsoft.com/en-us/ssms/install/install?redirectedfrom=MSDN)
 + [Connect C# server to local Database](https://learn.microsoft.com/en-in/training/modules/build-web-api-minimal-database/)
 + [Microsoft.EntityFrameworkCore.SqlServer](Microsoft.EntityFrameworkCore.SqlServer)
++ [Understanding EF](https://medium.com/@nwonahr/understanding-dbcontext-and-dbset-in-ef-core-a-creative-dive-f0c5d6b92471)
++ [EF LINQ Queries](https://learn.microsoft.com/en-us/ef/core/querying/)
