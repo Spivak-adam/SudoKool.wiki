@@ -20,3 +20,4 @@
 + [Microsoft.EntityFrameworkCore.SqlServer](Microsoft.EntityFrameworkCore.SqlServer)
 + [Understanding EF](https://medium.com/@nwonahr/understanding-dbcontext-and-dbset-in-ef-core-a-creative-dive-f0c5d6b92471)
 + [EF LINQ Queries](https://learn.microsoft.com/en-us/ef/core/querying/)
++ [ASP.NET Core REST API DbContext](https://www.pragimtech.com/blog/blazor/asp.net-core-rest-api-dbcontext/)
