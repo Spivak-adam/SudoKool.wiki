@@ -7,8 +7,7 @@ Any information, articles, documentation, tutorials, or resources researched and
 
 The goal of this wiki is to provide clear documentation of the project’s evolution, showcase development progress, and maintain transparency for the technologies, concepts, and methodologies used while building SudoKool.
 
-## **Overview** 
-+ [TEST Hyperlink](https://google.com)
+## **Overview**
 
 ### **Tech Stack**
 + Frontend
