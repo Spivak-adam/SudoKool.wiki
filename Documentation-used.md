@@ -5,6 +5,7 @@
 + [First Home page](https://angular.dev/tutorials/first-app/02-Home)
 + [Table Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/td)
 + [@For in angular](https://angular.dev/api/core/@for#track-and-objects-identity)
++ [HTTPS in Angular](https://medium.com/@roshannavale7/mastering-httpclient-in-angular-the-gateway-to-efficient-api-communication-6ed382d07aba)
 
 ### C#
 + [Get Started with C#](https://code.visualstudio.com/docs/csharp/get-started)
