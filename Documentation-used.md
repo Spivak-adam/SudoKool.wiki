@@ -5,7 +5,8 @@
 + [First Home page](https://angular.dev/tutorials/first-app/02-Home)
 + [Table Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/td)
 + [@For in angular](https://angular.dev/api/core/@for#track-and-objects-identity)
-+ [HTTPClient in Angular](https://dev.to/chintanonweb/deep-dive-into-angulars-httpclient-everything-you-need-to-know-43ai)
++ [HTTPClient deep dive in Angular](https://dev.to/chintanonweb/deep-dive-into-angulars-httpclient-everything-you-need-to-know-43ai)
+[HTTP Client](https://angular.dev/guide/http)
 
 ### C#
 + [Get Started with C#](https://code.visualstudio.com/docs/csharp/get-started)
